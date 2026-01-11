@@ -1,0 +1,2 @@
+# Python version >= 3.7 required for dataclasses
+# No external dependencies needed - uses only Python standard library
